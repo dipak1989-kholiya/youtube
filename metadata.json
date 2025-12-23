@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Video Downloader",
+  "description": "A sleek and modern user interface for a YouTube video downloader. Paste a video URL to see available download formats and video details. Note: This is a UI demonstration and does not perform actual video downloads.",
+  "requestFramePermissions": []
+}
